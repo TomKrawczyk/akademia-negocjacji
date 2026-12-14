@@ -95,12 +95,12 @@ window.ACADEMY = {
               ['„Czego nie chcecie stracić?”', 'obawę, którą trzeba zaadresować'],
               ['„Kto jeszcze patrzy na tę decyzję?”', 'interesy innych osób w firmie']
             ] },
-            { t: 'p', v: 'Przykład: klient żąda rabatu 10%. Interesem nie jest rabat, tylko zmieszczenie się w budżecie 200 tysięcy. Rozwiązania: dłuższy termin płatności, mniejszy zakres w pierwszym etapie, rozbicie na dwie umowy w dwóch latach, leasing. Żadne z nich nie obniża ceny za kWp, a wszystkie rozwiązują problem.' },
+            { t: 'p', v: 'Przykład: klient żąda rabatu 10%. Interesem nie jest rabat, tylko zmieszczenie się w budżecie 200 tysięcy. Rozwiązania: dłuższy termin płatności, mniejszy zakres w pierwszym etapie, rozbicie na dwie umowy w dwóch latach, leasing. Żadne z nich nie obniża ceny za stanowisko, a wszystkie rozwiązują problem.' },
             { t: 'scene', title: 'Scenka: rabat, którego nie trzeba dawać', lines: [
               { who: 'Klient', cls: 'k', text: 'Musimy zejść o 10%, inaczej nie przejdzie przez zarząd.' },
               { who: 'Handlowiec', cls: 'c', text: 'Rozumiem. A limit, który ma zarząd, to kwota na ten rok czy na cały projekt?' },
-              { who: 'Klient', cls: 'k', text: 'Na ten rok. W przyszłym mamy drugą halę.' },
-              { who: 'Handlowiec', cls: 'c', text: 'Więc nie musicie obniżać ceny — wystarczy przesunąć 20% wartości na przyszły rok. Ta sama instalacja, ten sam termin, budżet się zgadza.' }
+              { who: 'Klient', cls: 'k', text: 'Na ten rok. W przyszłym otwieramy drugi oddział.' },
+              { who: 'Handlowiec', cls: 'c', text: 'Więc nie musicie obniżać ceny — wystarczy przesunąć 20% wartości na przyszły rok. Ten sam zakres, ten sam termin, budżet się zgadza.' }
             ], note: 'Rabat był stanowiskiem. Budżet roczny był interesem.' },
             { t: 'warn', v: '<b>Nigdy nie pytaj „dlaczego” w formie oskarżenia.</b> „Dlaczego chcecie rabat?” brzmi jak „czemu mnie oszukujecie”. Używaj: „co się musi stać, żeby to przeszło?”.' }
           ],
