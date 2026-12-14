@@ -249,3 +249,17 @@ Wniosek: ta sama oferta, ta sama VAP, inny wynik — bo rozmowa przeniosła się
     ]
   });
 })();
+
+/* --- figury merytoryczne dopięte do modułów --- */
+(function () {
+  var A = window.ACADEMY;
+  var MAP = {
+    '09': ['img/neg-narzedzia.svg', 'Pięć narzędzi Vossa w kolejności użycia.'],
+    '10': ['img/neg-voss.svg', 'Dwie szkoły, dwa zadania.'],
+    '11': ['img/neg-granice.svg', 'BATNA, VAP i MPF — strefa porozumienia.'],
+  };
+  A.parts.forEach(function (p) { p.modules.forEach(function (m) {
+    var e = MAP[m.n]; if (!e) return;
+    m.blocks = (m.blocks || []).concat([{ t: 'img', src: e[0], alt: e[1], cap: e[1] }]);
+  }); });
+})();
