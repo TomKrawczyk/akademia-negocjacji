@@ -24,3 +24,13 @@ window.SLIDES = {
     { k: 'Zamknięcie', t: 'Liczby mówią kiedy, język mówi jak', quote: 'BATNA mówi ci, kiedy wstać od stołu. Empatia taktyczna mówi, jak sprawić, żebyś nie musiał.', n: 'Kolejność zawsze ta sama: najpierw liczby na kartce, potem rozmowa.' }
   ]
 };
+
+/* --- grafiki (dopięte automatycznie) --- */
+window.SLIDES.slides[0].img = 'img/cover.png';
+window.SLIDES.slides[0].big = true;
+window.SLIDES.slides[2].fig = 'img/neg-narzedzia.svg';
+window.SLIDES.slides[2].cap = 'Pięć narzędzi Vossa w kolejności użycia w jednej rozmowie.';
+window.SLIDES.slides[4].fig = 'img/neg-voss.svg';
+window.SLIDES.slides[4].cap = 'Dwie szkoły, dwa zadania: przygotowanie i prowadzenie rozmowy.';
+window.SLIDES.slides[6].fig = 'img/neg-granice.svg';
+window.SLIDES.slides[6].cap = 'Trzy granice ceny i strefa porozumienia. Gdy VAP bije MPF, zmieniasz zakres.';
