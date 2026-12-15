@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Akademia Negocjacji</title>
+    <link>https://tomkrawczyk.github.io/akademia-negocjacji/</link>
+    <language>pl</language>
+    <description>Wersja audio akademii: Akademia Negocjacji. Lektor AI.</description>
+    <itunes:author>Akademie szkoleniowe</itunes:author>
+    <itunes:summary>Cały materiał akademii czytany przez lektora AI, moduł po module.</itunes:summary>
+    <itunes:image href="https://tomkrawczyk.github.io/akademia-negocjacji/img/cover.png"/>
+    <image><url>https://tomkrawczyk.github.io/akademia-negocjacji/img/cover.png</url><title>Akademia Negocjacji</title><link>https://tomkrawczyk.github.io/akademia-negocjacji/</link></image>
+    <itunes:category text="Business"/>
+    <itunes:explicit>false</itunes:explicit>
+    <lastBuildDate>Tue, 15 Dec 2026 12:35:21 +0000</lastBuildDate>
+    <item>
+      <title>01 · Negocjacje to nie bitwa</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-negocjacji/dist/audio/01-negocjacje-to-nie-bitwa.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-negocjacji/dist/audio/01-negocjacje-to-nie-bitwa.mp3" length="1098191" type="audio/mpeg"/>
+      <itunes:duration>2:17</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 01 akademii Akademia Negocjacji, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>02 · BATNA, ZOPA i cena oporu</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-negocjacji/dist/audio/02-batna-zopa-i-cena-oporu.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-negocjacji/dist/audio/02-batna-zopa-i-cena-oporu.mp3" length="1097616" type="audio/mpeg"/>
+      <itunes:duration>2:17</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 02 akademii Akademia Negocjacji, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>03 · Interesy, nie stanowiska</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-negocjacji/dist/audio/03-interesy-nie-stanowiska.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-negocjacji/dist/audio/03-interesy-nie-stanowiska.mp3" length="1218576" type="audio/mpeg"/>
+      <itunes:duration>2:32</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 03 akademii Akademia Negocjacji, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>04 · Kotwica, zakres i ustępstwa</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-negocjacji/dist/audio/04-kotwica-zakres-i-ustepstwa.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-negocjacji/dist/audio/04-kotwica-zakres-i-ustepstwa.mp3" length="1026580" type="audio/mpeg"/>
+      <itunes:duration>2:08</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 04 akademii Akademia Negocjacji, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>05 · Test gotowości negocjacyjnej</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-negocjacji/dist/audio/05-test-gotowosci-negocjacyjnej.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-negocjacji/dist/audio/05-test-gotowosci-negocjacyjnej.mp3" length="1127573" type="audio/mpeg"/>
+      <itunes:duration>2:21</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 05 akademii Akademia Negocjacji, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>06 · Obiekcje cenowe i pułapki rabatowe</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-negocjacji/dist/audio/06-obiekcje-cenowe-i-puapki-rabatowe.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-negocjacji/dist/audio/06-obiekcje-cenowe-i-puapki-rabatowe.mp3" length="1155419" type="audio/mpeg"/>
+      <itunes:duration>2:24</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 06 akademii Akademia Negocjacji, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>07 · Trudne sytuacje: ultimatum, agresja, blef</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-negocjacji/dist/audio/07-trudne-sytuacje-ultimatum-agresja-blef.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-negocjacji/dist/audio/07-trudne-sytuacje-ultimatum-agresja-blef.mp3" length="1136225" type="audio/mpeg"/>
+      <itunes:duration>2:22</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 07 akademii Akademia Negocjacji, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>08 · Zamknięcie i protokół ustaleń</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-negocjacji/dist/audio/08-zamkniecie-i-protoko-ustalen.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-negocjacji/dist/audio/08-zamkniecie-i-protoko-ustalen.mp3" length="1107225" type="audio/mpeg"/>
+      <itunes:duration>2:18</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 08 akademii Akademia Negocjacji, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>09 · Chris Voss: negocjacje bez kompromisu</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-negocjacji/dist/audio/09-chris-voss-negocjacje-bez-kompromisu.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-negocjacji/dist/audio/09-chris-voss-negocjacje-bez-kompromisu.mp3" length="1495837" type="audio/mpeg"/>
+      <itunes:duration>3:07</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 09 akademii Akademia Negocjacji, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>10 · BATNA i szkoła harwardzka — co Voss odrzuca, a co zostaje</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-negocjacji/dist/audio/10-batna-i-szkoa-harwardzka-co-voss-odrzuca-a-co-zo.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-negocjacji/dist/audio/10-batna-i-szkoa-harwardzka-co-voss-odrzuca-a-co-zo.mp3" length="1259892" type="audio/mpeg"/>
+      <itunes:duration>2:37</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 10 akademii Akademia Negocjacji, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>11 · BATNA, MPF i VAP — trzy granice ceny</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-negocjacji/dist/audio/11-batna-mpf-i-vap-trzy-granice-ceny.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-negocjacji/dist/audio/11-batna-mpf-i-vap-trzy-granice-ceny.mp3" length="1387742" type="audio/mpeg"/>
+      <itunes:duration>2:53</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 11 akademii Akademia Negocjacji, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>12 · Oznaczanie, lustro, audyt oskarżeń</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-negocjacji/dist/audio/12-oznaczanie-lustro-audyt-oskarzen.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-negocjacji/dist/audio/12-oznaczanie-lustro-audyt-oskarzen.mp3" length="1290396" type="audio/mpeg"/>
+      <itunes:duration>2:41</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 12 akademii Akademia Negocjacji, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>13 · Pytania kalibrowane i „to prawda”</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-negocjacji/dist/audio/13-pytania-kalibrowane-i-to-prawda.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-negocjacji/dist/audio/13-pytania-kalibrowane-i-to-prawda.mp3" length="1211677" type="audio/mpeg"/>
+      <itunes:duration>2:31</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 13 akademii Akademia Negocjacji, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>14 · Dwa przebiegi tej samej rozmowy</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-negocjacji/dist/audio/14-dwa-przebiegi-tej-samej-rozmowy.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-negocjacji/dist/audio/14-dwa-przebiegi-tej-samej-rozmowy.mp3" length="1484311" type="audio/mpeg"/>
+      <itunes:duration>3:06</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 14 akademii Akademia Negocjacji, czyta lektor AI.</description>
+    </item>
+  </channel>
+</rss>
